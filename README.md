@@ -4,7 +4,7 @@ A production-grade customer support system built with LangChain (v1.x), LangGrap
 
 
 
-🚀 Features
+Features:
 
 Intelligent Routing: Uses a graph-based state machine to route queries between RAG tools and database tools.
 
@@ -30,13 +30,13 @@ Modern Tooling: Built with uv for lightning-fast dependency management.
 
 
 
-🛠️ Tech Stack
+Tech Stack
 
 Framework: LangChain, LangGraph
 
 
 
-LLM: OpenAI GPT-4o
+LLM: OpenAI GPT-4o-mini
 
 
 
@@ -104,17 +104,12 @@ CHECKPOINTS\_DB\_PATH=checkpoints.sqlite
 
 3\. Install Dependencies
 
-Bash
-
 python -m uv sync
 
 4\. Initialize the Database
 
 Before running the app, set up your SQLite database and vector store:
 
-
-
-Bash
 
 python -m uv run python -m langchain\_bot.db\_init
 
@@ -125,8 +120,6 @@ Customer Interface
 Launch the main customer support chat:
 
 
-
-Bash
 
 python -m uv run streamlit run app.py
 
@@ -139,8 +132,7 @@ Launch the admin panel on a separate port to approve or reject pending actions:
 python -m uv run streamlit run app\_admin.py --server.port 8502
 
 
-
-🧪 Example Scenarios to Test
+Example Scenarios to Test
 
 Policy Inquiry: Ask, "What is your return policy for damaged items?" (Triggers RAG).
 
